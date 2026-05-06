@@ -1,0 +1,16 @@
+# Basic Memory database (local only — do not commit)
+.basic-memory/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local config overrides
+.env
+.env.local
